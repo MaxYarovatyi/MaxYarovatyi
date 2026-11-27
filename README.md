@@ -1,16 +1,14 @@
-## Hi there 👋
+# Maksym Yarovatyi
 
-<!--
-**MaxYarovatyi/MaxYarovatyi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Developer with a computer-engineering master's degree and a background in live TV production. I build tools for video streams, signal analysis and machine learning, and I work with AI coding agents every day.
 
-Here are some ideas to get you started:
+## Projects
+- **[monitor](https://github.com/MaxYarovatyi/monitor)**: multiviewer for live streams with MPEG-TS analysis and alarm diagnosis (Python, FFmpeg)
+- **[TVFaceId](https://github.com/MaxYarovatyi/TVFaceId)**: real-time face recognition from NDI video (C#/.NET, ONNX)
+- **[hyfed](https://github.com/MaxYarovatyi/hyfed)**: federated learning with differential privacy (C#/.NET, gRPC)
+- **[paintshop](https://github.com/MaxYarovatyi/paintshop)**: online gallery and store (Next.js, Supabase)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Stack
+C# · .NET · Python · TypeScript · FFmpeg · ONNX Runtime · gRPC · Docker · Git
+
+Based in Uzhhorod, Ukraine.
